@@ -1,0 +1,170 @@
+/* ==================================================
+   File   : css/style.css
+   Author : [Your Name]
+   Course : IMD318 Individual Project
+   ================================================== */
+
+/* 1. Theme colours (change these to restyle the whole site) */
+:root {
+  color-scheme: dark;
+  --primary: #a79cff;
+  --accent: #3ddbc9;
+  --pink: #f472b6;
+  --bg: #0d0b1a;
+  --surface: #17142b;
+  --text: #eeecfb;
+  --muted: #aeaacb;
+  --line: #2f2a52;
+  --radius: 18px;
+}
+
+/* 2. Base */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 1rem; }
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+  line-height: 1.65;
+  color: var(--text);
+  background: var(--bg);
+}
+img, video { max-width: 100%; height: auto; }
+a { color: var(--primary); }
+h1, h2, h3 { line-height: 1.2; margin-top: 0; }
+h2 { font-size: 1.5rem; }
+:focus-visible { outline: 3px solid var(--pink); outline-offset: 2px; }
+[hidden] { display: none !important; }
+
+/* 3. Accessibility helpers */
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.skip-link { position: absolute; left: -999px; }
+.skip-link:focus { left: 1rem; top: 1rem; z-index: 20; padding: .5rem 1rem; background: var(--surface); }
+
+/* 4. Header and navigation */
+.site-header { background: var(--surface); border-bottom: 1px solid var(--line); }
+.bar, .main-nav ul, main, .site-footer { max-width: 1060px; margin-inline: auto; padding-inline: 1.25rem; }
+.bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem; padding-block: .9rem; }
+.logo { font-size: 1.4rem; font-weight: 800; color: var(--text); text-decoration: none; }
+.logo span { color: var(--pink); }
+.main-nav ul { display: flex; flex-wrap: wrap; gap: .25rem; list-style: none; padding-bottom: .75rem; margin-block: 0; }
+.main-nav a { display: block; padding: .4rem .8rem; border-radius: 99px; color: var(--muted); font-weight: 600; text-decoration: none; transition: background .2s, color .2s; }
+.main-nav a:hover { background: var(--line); color: var(--text); }
+.main-nav a[aria-current="page"] { background: var(--primary); color: var(--surface); }
+
+/* 5. Buttons and form controls */
+button, .button, input, textarea { font: inherit; }
+button, .button {
+  cursor: pointer;
+  border: 2px solid var(--primary);
+  border-radius: 99px;
+  padding: .35rem .9rem;
+  background: transparent;
+  color: var(--primary);
+  font-weight: 600;
+}
+.button, button[aria-pressed="true"], .search button { background: var(--primary); color: var(--surface); }
+.button { display: inline-block; padding: .6rem 1.3rem; text-decoration: none; transition: transform .2s; }
+.button:hover { transform: translateY(-3px); }
+.button.outline { background: transparent; color: var(--primary); }
+input, textarea { width: 100%; padding: .55rem .9rem; border: 1px solid var(--line); border-radius: 12px; background: var(--bg); color: var(--text); }
+label { display: block; margin: .8rem 0 .25rem; font-weight: 600; }
+#contact-form button { margin-top: 1rem; }
+
+/* 6. Layout */
+main { padding-block: 2rem; }
+.page-title { padding: 2.5rem 2rem; margin-bottom: 1.5rem; border-radius: var(--radius); color: #fff; background: linear-gradient(120deg, #241b63, #43217a, #0b4a47); background-size: 200% 200%; animation: shift 10s ease infinite; }
+.page-title h1 { margin-bottom: .4rem; font-size: clamp(1.8rem, 5vw, 3rem); }
+.page-title p { margin: 0; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: clamp(1.1rem, 3vw, 2rem); margin-bottom: 1.5rem; box-shadow: 0 8px 24px rgb(0 0 0 / .35); animation: rise .6s ease both; }
+.toc { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.5rem; }
+.toc a { padding: .25rem .8rem; border: 1px dashed var(--primary); border-radius: 99px; text-decoration: none; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 1rem; }
+.hero { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 2rem; }
+.avatar { animation: float 5s ease-in-out infinite; }
+.greeting { margin: 0; font-size: 1.2rem; font-weight: 700; color: var(--accent); }
+.clock { margin: 0 0 1rem; font-family: Consolas, monospace; color: var(--muted); }
+.highlight { background: linear-gradient(transparent 60%, rgb(244 114 182 / .45) 60%); }
+mark { padding: 0 .25rem; border-radius: 4px; background: rgb(244 114 182 / .25); color: var(--text); }
+
+/* 7. Images, thumbnails and tiles */
+.map-image { display: block; border-radius: 12px; }
+.thumb, .tile { border: 1px solid var(--line); border-radius: 14px; overflow: hidden; transition: transform .25s, box-shadow .25s; }
+.thumb { text-decoration: none; font-weight: 600; }
+.thumb img { display: block; width: 100%; }
+.thumb span { display: block; padding: .6rem .8rem; }
+.tile { padding: 1.2rem; border-top: 6px solid var(--accent); }
+.thumb:hover, .tile:hover { transform: translateY(-6px); box-shadow: 0 12px 24px rgb(0 0 0 / .15); }
+
+/* 8. Tables */
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+caption { padding-bottom: .6rem; text-align: left; font-style: italic; color: var(--muted); }
+th, td { padding: .7rem .9rem; border: 1px solid var(--line); text-align: left; }
+th { background: rgb(109 93 252 / .14); }
+tbody tr:hover td { background: rgb(22 199 183 / .12); }
+tfoot td { font-size: .9rem; color: var(--muted); }
+
+/* 9. Lists with custom markers */
+.star-list li::marker { content: "★  "; color: var(--pink); }
+.check-list li::marker { content: "✔  "; color: var(--accent); }
+.heart-list li::marker { content: "♥  "; color: var(--pink); }
+.timeline { list-style: none; margin-left: .5rem; padding-left: 0; border-left: 4px solid var(--primary); }
+.timeline li { position: relative; padding: .6rem 0 .6rem 1.4rem; }
+.timeline li::before { content: ""; position: absolute; left: -10px; top: 1.05rem; width: 16px; height: 16px; border-radius: 50%; background: var(--pink); }
+.sitemap li { margin-bottom: .5rem; }
+
+/* 10. Text elements */
+blockquote { margin: 1rem 0 0; padding: .8rem 1.2rem; border-left: 5px solid var(--accent); font-style: italic; background: var(--bg); }
+pre { overflow-x: auto; padding: 1rem; border-radius: 12px; background: #08070f; color: #b8f5ec; }
+abbr { text-decoration: underline dotted; cursor: help; }
+address { font-style: normal; }
+.item { padding-left: 1.1rem; margin-bottom: 1.2rem; border-left: 4px solid var(--accent); }
+.item h3 { margin-bottom: 0; }
+.meta { margin: 0; color: var(--muted); font-size: .92rem; }
+
+/* 11. Skill bars */
+.skills { list-style: none; padding: 0; }
+.skills li { display: grid; grid-template-columns: 1fr auto; margin-bottom: 1rem; font-weight: 600; }
+.meter { grid-column: 1 / -1; height: 12px; overflow: hidden; border-radius: 99px; background: var(--line); }
+.fill { width: var(--level); height: 100%; background: linear-gradient(90deg, var(--primary), var(--accent)); animation: grow 1.4s ease both; }
+
+/* 12. Multimedia and gallery */
+video { display: block; border-radius: 12px; }
+audio { width: 100%; max-width: 480px; }
+.filters { display: flex; gap: .5rem; margin-bottom: 1rem; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1rem; }
+figure { margin: 0; text-align: center; }
+.photo { display: block; width: 100%; padding: 0; border: 0; border-radius: 14px; overflow: hidden; }
+.photo img { display: block; width: 100%; transition: transform .35s; }
+.photo:hover img { transform: scale(1.08); }
+.lightbox { width: min(92vw, 800px); padding: 1rem; border: 0; border-radius: var(--radius); background: var(--surface); color: var(--text); text-align: center; }
+.lightbox::backdrop { background: rgb(10 8 30 / .8); }
+.lightbox img { width: 100%; max-height: 65vh; object-fit: contain; }
+
+/* Photo slots: any picture size is cropped to fit */
+.photo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1rem; }
+.photo-grid img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 14px; }
+.photo-grid figure:only-child { width: 100%; max-width: 520px; justify-self: center; }
+
+/* 13. Footer and notification */
+.site-footer { padding-block: 1.5rem 3rem; border-top: 1px solid var(--line); text-align: center; font-size: .9rem; color: var(--muted); }
+.toast { position: fixed; right: 1rem; bottom: 1rem; max-width: calc(100% - 2rem); padding: .8rem 1.2rem; border-radius: 12px; background: #2f2a52; color: #fff; animation: rise .4s ease; }
+
+/* 14. Animations */
+@keyframes shift { 0%, 100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+@keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+@keyframes float { 50% { transform: translateY(-12px); } }
+@keyframes grow { from { width: 0; } }
+
+/* 15. Small screens */
+@media (max-width: 700px) {
+  .hero { grid-template-columns: 1fr; text-align: center; }
+  .avatar { order: -1; width: 180px; margin-inline: auto; }
+  .main-nav ul { flex-wrap: nowrap; overflow-x: auto; }
+  .main-nav a { white-space: nowrap; }
+}
+
+/* 16. Respect the "reduce motion" setting */
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
