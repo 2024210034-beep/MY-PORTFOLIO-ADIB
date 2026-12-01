@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<!-- ============================================
+     File    : contact.html
+     Page    : Contact
+     Author  : Adib Safwan
+     Course  : IMD318 Individual Project
+     Created : 28 November 2026
+     ============================================ -->
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Adib Safwan">
+  <meta name="description" content="Contact page of the personal website of Adib Safwan">
+  <title>Contact | Adib Safwan</title>
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+
+<body id="top">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Header and main navigation -->
+  <header class="site-header">
+    <div class="bar">
+      <a class="logo" href="index.html">Adib Safwan<span>.</span></a>
+    </div>
+    <nav class="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="biodata.html">Biodata</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="hobbies.html">Hobbies</a></li>
+        <li><a href="family.html">Family</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+        <li><a href="reflection.html">Reflection</a></li>
+        <li><a href="sitemap.html">Site Map</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="page-title">
+      <h1>Contact Me</h1>
+      <p>I would love to hear from you.</p>
+    </div>
+    <nav class="toc" aria-label="On this page">
+      <a href="#details">Details</a>
+      <a href="#social">Social media</a>
+      <a href="#message">Message</a>
+    </nav>
+    <section id="details" class="card">
+      <h2>Author details</h2>
+      <address>
+        Email: <a href="mailto:adibsafwan0377@gmail.com">adibsafwan0377@gmail.com</a><br>
+        Phone: <a href="tel:+60198494067">019-849 4067</a>
+      </address>
+    </section>
+    <section id="social" class="card">
+      <h2>Follow me</h2>
+      <div class="grid">
+        <a class="thumb" href="https://www.tiktok.com/@adibsfwn" target="_blank" rel="noopener"><img
+            src="images/tiktok.jpeg" alt="" width="320" height="180"><span>TikTok: @adibsfwn</span></a>
+        <a class="thumb" href="https://www.instagram.com/adibsafwan._" target="_blank" rel="noopener"><img
+            src="images/ig.jpeg" alt="" width="320" height="180"><span>Instagram: @adibsafwan._</span></a>
+      </div>
+    </section>
+    <section id="message" class="card">
+      <h2>Send a message</h2>
+      <p>Submitting opens your email application with the message filled in.</p>
+      <form id="contact-form" data-email="yourname@example.com" action="mailto:yourname@example.com" method="post"
+        enctype="text/plain">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+        <label for="text">Message</label>
+        <textarea id="text" name="message" rows="5" required></textarea>
+        <button type="submit" class="button">Send message</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer: statement of ownership and dates -->
+  <footer class="site-footer">
+    <p><strong>Statement of Ownership:</strong> This website is owned and maintained by Adib Safwan,
+      student of Universiti Teknologi MARA (<abbr title="Universiti Teknologi MARA">UiTM</abbr>),
+      for the IMD318 Individual Project.</p>
+    <p>Created: <time datetime="2026-11-28">28 November 2026</time> |
+      Last updated: <time datetime="2026-12-01">1 December 2026</time></p>
+    <p>&copy; 2026 Adib Safwan. <a href="contact.html">Contact the author</a> | <a href="sitemap.html">Site map</a> | <a
+        href="#top">Back to top</a></p>
+  </footer>
+  <div class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+
+</html>

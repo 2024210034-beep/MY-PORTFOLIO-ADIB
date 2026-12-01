@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<!-- ============================================
+     File    : hobbies.html
+     Page    : Hobbies
+     Author  : Adib Safwan
+     Course  : IMD318 Individual Project
+     Created : 28 November 2026
+     ============================================ -->
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Adib Safwan">
+  <meta name="description" content="Hobbies page of the personal website of Adib Safwan">
+  <title>Hobbies | Adib Safwan</title>
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+
+<body id="top">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Header and main navigation -->
+  <header class="site-header">
+    <div class="bar">
+      <a class="logo" href="index.html">Adib Safwan<span>.</span></a>
+    </div>
+    <nav class="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="biodata.html">Biodata</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="hobbies.html" aria-current="page">Hobbies</a></li>
+        <li><a href="family.html">Family</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="reflection.html">Reflection</a></li>
+        <li><a href="sitemap.html">Site Map</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="page-title">
+      <h1>Hobbies</h1>
+      <p>What I enjoy doing in my free time.</p>
+    </div>
+    <nav class="toc" aria-label="On this page">
+      <a href="#favourites">Activities</a>
+      <a href="#video">Video</a>
+      <a href="#audio">Audio</a>
+    </nav>
+    <section id="favourites" class="card">
+      <h2>Favourite activities</h2>
+      <div class="grid">
+        <article class="tile">
+          <h3>Playing Futsal</h3>
+          <p>My favourite sport to play with friends.</p>
+        </article>
+        <article class="tile">
+          <h3>Photography</h3>
+          <p>Enjoy capturing moments and landscapes.</p>
+        </article>
+        <article class="tile">
+          <h3>Music</h3>
+          <p>Love listening to Malay music.</p>
+        </article>
+      </div>
+    </section>
+    <section id="video" class="card">
+      <h2>My Favourite Video</h2>
+      <video controls preload="metadata" poster="images/videop.jpeg" width="640" height="360">
+        <source src="media/video.mp4" type="video/mp4">
+        <track kind="captions" src="media/captions.vtt" srclang="en" label="English">
+        Your browser does not support video. <a href="media/video.mp4">Download the video</a>.
+      </video>
+    </section>
+    <section id="audio" class="card">
+      <h2>Favourite Music</h2>
+      <audio controls preload="metadata">
+        <source src="media/awie.mp3" type="audio/mpeg">
+        Your browser does not support audio. <a href="media/awie.mp3">Download the audio</a>.
+      </audio>
+      <p>My favourite song by Awie.</p>
+    </section>
+  </main>
+
+  <!-- Footer: statement of ownership and dates -->
+  <footer class="site-footer">
+    <p><strong>Statement of Ownership:</strong> This website is owned and maintained by Adib Safwan,
+      student of Universiti Teknologi MARA (<abbr title="Universiti Teknologi MARA">UiTM</abbr>),
+      for the IMD318 Individual Project.</p>
+    <p>Created: <time datetime="2026-11-28">28 November 2026</time> |
+      Last updated: <time datetime="2026-12-01">1 December 2026</time></p>
+    <p>&copy; 2026 Adib Safwan. <a href="contact.html">Contact the author</a> | <a href="sitemap.html">Site map</a> | <a
+        href="#top">Back to top</a></p>
+  </footer>
+  <div class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+
+</html>

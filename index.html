@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<!-- ============================================
+     File    : index.html
+     Page    : Home
+     Author  : Adib Safwan
+     Course  : IMD318 Individual Project
+     Created : 28 November 2026
+     ============================================ -->
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Adib Safwan">
+  <meta name="description" content="Home page of the personal website of Adib Safwan">
+  <title>Home | Adib Safwan</title>
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+
+<body id="top">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Header and main navigation -->
+  <header class="site-header">
+    <div class="bar">
+      <a class="logo" href="index.html">Adib Safwan<span>.</span></a>
+    </div>
+    <nav class="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="biodata.html">Biodata</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="hobbies.html">Hobbies</a></li>
+        <li><a href="family.html">Family</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="reflection.html">Reflection</a></li>
+        <li><a href="sitemap.html">Site Map</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="page-title">
+      <h1>Hello, I'm Adib Safwan</h1>
+      <p>Information management student, curious learner and creator of this website.</p>
+    </div>
+    <nav class="toc" aria-label="On this page">
+      <a href="#explore">Explore</a>
+    </nav>
+    <section class="hero card">
+      <div>
+        <p class="greeting" id="greeting">Welcome!</p>
+        <p class="clock" id="clock" aria-label="Current time"></p>
+        <h2>Turning ideas into <u>useful</u> digital content</h2>
+        <p>I am a <strong>Diploma In Information Management</strong> student at <abbr
+            title="Universiti Teknologi MARA">UiTM</abbr> <em>Segamat</em>.
+          I enjoy organising information, designing web pages and <span class="highlight">learning something new</span>
+          every semester.</p>
+        <p><a class="button" href="biodata.html">About me</a> <a class="button outline" href="contact.html">Get in
+            touch</a></p>
+      </div>
+      <img class="avatar" src="images/homepage.jpeg" alt="Illustrated portrait of the author"width="280" height="280" 
+style="border-radius: 50%; object-fit: cover;">
+    </section>
+
+    <section id="explore" class="card">
+      <h2>Explore my desk</h2>
+      <p>Click the books, laptop, camera or envelope to visit a page.</p>
+      <!-- Image map -->
+      <img class="map-image" src="images/desk-map.svg" usemap="#desk" width="960" height="540"
+        alt="Study desk. Books open Education, laptop opens Skills, camera opens Gallery, envelope opens Contact.">
+      <map name="desk">
+        <area shape="rect" coords="70,220,255,420" href="education.html" alt="Education">
+        <area shape="rect" coords="290,150,670,430" href="skills.html" alt="Skills">
+        <area shape="rect" coords="720,245,890,425" href="gallery.html" alt="Gallery">
+        <area shape="rect" coords="420,450,720,525" href="contact.html" alt="Contact">
+      </map>
+      <p class="text-alternative"><a href="education.html">Education</a> | <a href="skills.html">Skills</a> | <a
+          href="gallery.html">Gallery</a> | <a href="contact.html">Contact</a></p>
+    </section>
+  </main>
+
+  <!-- Footer: statement of ownership and dates -->
+  <footer class="site-footer">
+    <p><strong>Statement of Ownership:</strong> This website is owned and maintained by Adib Safwan,
+      student of Universiti Teknologi MARA (<abbr title="Universiti Teknologi MARA">UiTM</abbr>),
+      for the IMD318 Individual Project.</p>
+    <p>Created: <time datetime="2026-11-28">28 November 2026</time> |
+      Last updated: <time datetime="2026-12-01">1 December 2026</time></p>
+    <p>&copy; 2026 Adib Safwan. <a href="contact.html">Contact the author</a> | <a href="sitemap.html">Site map</a> | <a
+        href="#top">Back to top</a></p>
+  </footer>
+  <div class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+
+</html>
